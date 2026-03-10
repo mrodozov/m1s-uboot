@@ -1,0 +1,5 @@
+# Build outputs and on-demand source clones — never committed.
+/out/
+/work/
+*~
+*.swp
