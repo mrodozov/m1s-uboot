@@ -7,7 +7,7 @@
 #
 # Toolchain: the host's aarch64 cross-gcc (Fedora: gcc-aarch64-linux-gnu,
 #            Debian: gcc-aarch64-linux-gnu). Blobs: Rockchip rkbin (DDR + BL31).
-# All repos/commits/blob globs come from pins.conf.
+# All repos/commits/blob globs come from params.conf.
 
 set -euo pipefail
 RECIPES_DIR="$(cd "$(dirname "$0")" && pwd)"

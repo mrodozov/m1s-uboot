@@ -10,7 +10,7 @@ The **mainline** U-Boot is the canonical bootloader. The Hardkernel vendor build
 is kept as a documented alternative / reference.
 
 Every source repo, commit, toolchain path and defconfig is pinned in
-[`pins.conf`](pins.conf); the scripts only *read* it.
+[`params.conf`](params.conf); the scripts only *read* it.
 
 ## What's here
 
@@ -38,7 +38,7 @@ sudo apt install gcc-aarch64-linux-gnu make bison flex libssl-dev bc \
     device-tree-compiler python3 swig
 ```
 
-Plus the **Linaro 7.4-2019.02** toolchain for the HK build only (path in `pins.conf`).
+Plus the **Linaro 7.4-2019.02** toolchain for the HK build only (path in `params.conf`).
 
 ## Usage
 

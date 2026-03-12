@@ -11,7 +11,7 @@
 # drops the atf-* entries and the board never even lights the SYS LED.
 #
 # Toolchain: Linaro GCC 7.4-2019.02 (newer gcc miscompiles this 2017.09 tree).
-# All repos/commits/toolchain/board come from pins.conf.
+# All repos/commits/toolchain/board come from params.conf.
 
 set -euo pipefail
 RECIPES_DIR="$(cd "$(dirname "$0")" && pwd)"
@@ -20,7 +20,7 @@ source "$RECIPES_DIR/_common.sh"
 
 [[ -d "$LINARO_TOOLCHAIN_BIN" ]] || {
     echo "ERROR: Linaro toolchain not found: $LINARO_TOOLCHAIN_BIN" >&2
-    echo "       (see pins.conf LINARO_TOOLCHAIN_BIN)" >&2
+    echo "       (see params.conf LINARO_TOOLCHAIN_BIN)" >&2
     exit 1
 }
 export PATH="$LINARO_TOOLCHAIN_BIN:$PATH"

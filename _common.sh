@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Shared helpers for the m1s-build-recipes build-*.sh scripts.
 # Sourced, not executed. Expects RECIPES_DIR to be set by the caller, then
-# sources pins.conf and exposes resolve_src / need_tool / apply_patch_once.
+# sources params.conf and exposes resolve_src / need_tool / apply_patch_once.
 
 : "${RECIPES_DIR:?_common.sh: RECIPES_DIR must be set before sourcing}"
-# shellcheck source=pins.conf
-source "$RECIPES_DIR/pins.conf"
+# shellcheck source=params.conf
+source "$RECIPES_DIR/params.conf"
 
 OUT_BASE="${OUT_BASE:-$RECIPES_DIR/out}"
 
